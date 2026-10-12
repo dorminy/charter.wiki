@@ -13,14 +13,30 @@ The application:
 - Supports both NNS and standard chords
 - Saves projects as JSON files
 
-## Getting Started
+## Design Philosophy
 
-New users should begin here:
+Nashville Chart Builder follows several principles:
 
-1. Quick Start Guide
-2. Chart Structure
-3. Chord and Rhythm Notation
-4. Printing and Layout
+### Fast
+
+Charts should be editable in real time during rehearsal.
+
+### Portable
+
+Charts are stored as simple JSON files.
+
+### Printable
+
+Printed charts should look professional without additional formatting.
+
+### Offline
+
+No server or account is required.
+
+### Musician-Friendly
+
+Notation emphasizes real-world musician workflows rather than theoretical complexity.
+
 
 ## Major Features
 
@@ -34,14 +50,3 @@ New users should begin here:
 - Intelligent print layouts
 - JSON save/load
 
-## Wiki Contents
-
-- Quick Start Guide
-- Chart Structure
-- Nashville Number System
-- Chord and Rhythm Notation
-- Lyric Sheet Mode
-- Printing and Layout
-- Keyboard Shortcuts
-- JSON File Format
-- FAQ
