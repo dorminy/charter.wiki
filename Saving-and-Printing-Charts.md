@@ -35,3 +35,43 @@ Prints are optimized for:
 - Portrait orientation
 
 No manual formatting is required.
+
+# JSON File Format
+
+Charts are saved as JSON.
+
+## Saved Data
+
+The file contains:
+
+- Song metadata
+- Chord chart
+- Sections
+- Notes
+- Lyric sheet
+- Layout preferences
+
+## Purpose
+
+JSON files provide:
+
+- Portability
+- Backup capability
+- Version control support
+- Offline storage
+
+## Typical Workflow
+
+Create chart:
+
+```
+Download JSON
+```
+
+Later:
+
+```
+Load JSON
+```
+
+and continue editing.
